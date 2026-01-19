@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <header>
+        <h1>Contactez-moi</h1>
+        <nav>
+            <ul>
+                <li><a href="index.html">Accueil</a></li>
+                <li><a href="parcours.html">Parcours Académique</a></li>
+                <li><a href="competences.html">Compétences</a></li>
+                <li><a href="experiences.html">Expériences</a></li>
+                <li><a href="manifestations.html">Manifestations</a></li>
+                <li><a href="matieres.html">Matières & Projets</a></li>
+                <li><a href="passions.html">Passions</a></li>
+                <li><a href="quiz.html">Quiz</a></li>
+                <li><a href="contact.html">Contact</a></li>
+                <li><a href="temoignage.html">Témoignage IIT</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <section>
+            <h2>Envoyez-moi un message</h2>
+            <p>Vous avez une question, une opportunité professionnelle ou simplement envie d'échanger ? N'hésitez pas à
+                me contacter en remplissant le formulaire ci-dessous.</p>
+
+            <form action="mailto:votre.email@example.com" method="post" enctype="text/plain">
+                <div class="form-group">
+                    <label for="nom">Nom complet *</label>
+                    <input type="text" id="nom" name="nom" required placeholder="Votre nom et prénom">
+                </div>
+
+                <div class="form-group">
+                    <label for="email">Adresse email *</label>
+                    <input type="email" id="email" name="email" required placeholder="votre.email@example.com">
+                </div>
+
+                <div class="form-group">
+                    <label for="telephone">Téléphone</label>
+                    <input type="tel" id="telephone" name="telephone" placeholder="+216 XX XXX XXX">
+                </div>
+
+                <div class="form-group">
+                    <label for="sujet">Sujet *</label>
+                    <select id="sujet" name="sujet" required>
+                        <option value="">-- Choisissez un sujet --</option>
+                        <option value="collaboration">Proposition de collaboration</option>
+                        <option value="stage">Opportunité de stage</option>
+                        <option value="projet">Projet professionnel</option>
+                        <option value="question">Question technique</option>
+                        <option value="autre">Autre</option>
+                    </select>
+                </div>
+
+                <div class="form-group">
+                    <label for="message">Message *</label>
+                    <textarea id="message" name="message" required
+                        placeholder="Écrivez votre message ici..."></textarea>
+                </div>
+
+                <button type="submit">📧 Envoyer le message</button>
+            </form>
+        </section>
+
+        <section>
+            <h2>Autres moyens de me contacter</h2>
+            <article>
+                <h3>📧 Email</h3>
+                <p><a href="mailto:raida.ktata@gmail.com">raida.ktata@gmail.com</a></p>
+            </article>
+
+            <article>
+                <h3>📱 Téléphone</h3>
+                <p>+216 44254746</p>
+            </article>
+
+            <article>
+                <h3>📍 Localisation</h3>
+                <p>Sakiet Eddaier, Sfax, Tunisie</p>
+            </article>
+
+            <article>
+                <h3>🔗 Réseaux sociaux</h3>
+                <div class="social-icons">
+                    <a href="https://www.linkedin.com/in/raida-ktata-057794277?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=android_app"
+                        title="LinkedIn" class="social-link">
+                        <span class="icon">🔗</span> LinkedIn
+                    </a>
+                    <a href="https://github.com/raydaktata" title="GitHub" class="social-link">
+                        <span class="icon">💻</span> GitHub
+                    </a>
+                    <a href="https://www.instagram.com/rayda_ktata/" title="Instagram" class="social-link">
+                        <span class="icon">📸</span> Instagram
+                    </a>
+                    <a href="https://www.facebook.com/rayda.ktata/" title="Facebook" class="social-link">
+                        <span class="icon">📘</span> Facebook
+                    </a>
+                </div>
+            </article>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2025 - Site Personnel - Rayda Ktata</p>
+    </footer>
+</body>
+
+</html>

@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Quiz Programmation Web</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <header>
+        <h1>Quiz : Programmation Web</h1>
+        <nav>
+            <ul>
+                <li><a href="index.html">Accueil</a></li>
+                <li><a href="parcours.html">Parcours Académique</a></li>
+                <li><a href="competences.html">Compétences</a></li>
+                <li><a href="experiences.html">Expériences</a></li>
+                <li><a href="manifestations.html">Manifestations</a></li>
+                <li><a href="matieres.html">Matières & Projets</a></li>
+                <li><a href="passions.html">Passions</a></li>
+                <li><a href="quiz.html">Quiz</a></li>
+                <li><a href="contact.html">Contact</a></li>
+                <li><a href="temoignage.html">Témoignage IIT</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <section>
+            <h2>Testez vos connaissances en Programmation Web</h2>
+            <p>Ce quiz contient 12 questions sur HTML, CSS et JavaScript. Répondez à toutes les questions puis cliquez
+                sur "Valider" pour voir votre score.</p>
+
+            <form id="quizForm" class="quiz-container">
+                <div class="question">
+                    <h3>Question 1 : Que signifie HTML ?</h3>
+                    <div class="options">
+                        <label><input type="radio" name="q1" value="a"> Hyper Text Markup Language</label>
+                        <label><input type="radio" name="q1" value="b"> High Tech Modern Language</label>
+                        <label><input type="radio" name="q1" value="c"> Hyper Transfer Markup Language</label>
+                        <label><input type="radio" name="q1" value="d"> Home Tool Markup Language</label>
+                    </div>
+                </div>
+
+                <div class="question">
+                    <h3>Question 2 : Quelle balise HTML est utilisée pour créer un lien hypertexte ?</h3>
+                    <div class="options">
+                        <label><input type="radio" name="q2" value="a"> &lt;link&gt;</label>
+                        <label><input type="radio" name="q2" value="b"> &lt;a&gt;</label>
+                        <label><input type="radio" name="q2" value="c"> &lt;href&gt;</label>
+                        <label><input type="radio" name="q2" value="d"> &lt;url&gt;</label>
+                    </div>
+                </div>
+
+                <div class="question">
+                    <h3>Question 3 : CSS signifie :</h3>
+                    <div class="options">
+                        <label><input type="radio" name="q3" value="a"> Computer Style Sheets</label>
+                        <label><input type="radio" name="q3" value="b"> Cascading Style Sheets</label>
+                        <label><input type="radio" name="q3" value="c"> Creative Style Sheets</label>
+                        <label><input type="radio" name="q3" value="d"> Colorful Style Sheets</label>
+                    </div>
+                </div>
+
+                <div class="question">
+                    <h3>Question 4 : Comment déclare-t-on une variable en JavaScript ?</h3>
+                    <div class="options">
+                        <label><input type="radio" name="q4" value="a"> variable x;</label>
+                        <label><input type="radio" name="q4" value="b"> var x;</label>
+                        <label><input type="radio" name="q4" value="c"> v x;</label>
+                        <label><input type="radio" name="q4" value="d"> declare x;</label>
+                    </div>
+                </div>
+
+                <div class="question">
+                    <h3>Question 5 : Quelle propriété CSS est utilisée pour changer la couleur du texte ?</h3>
+                    <div class="options">
+                        <label><input type="radio" name="q5" value="a"> text-color</label>
+                        <label><input type="radio" name="q5" value="b"> font-color</label>
+                        <label><input type="radio" name="q5" value="c"> color</label>
+                        <label><input type="radio" name="q5" value="d"> text-style</label>
+                    </div>
+                </div>
+
+                <div class="question">
+                    <h3>Question 6 : Quelle balise HTML est utilisée pour définir un titre principal ?</h3>
+                    <div class="options">
+                        <label><input type="radio" name="q6" value="a"> &lt;heading&gt;</label>
+                        <label><input type="radio" name="q6" value="b"> &lt;h1&gt;</label>
+                        <label><input type="radio" name="q6" value="c"> &lt;title&gt;</label>
+                        <label><input type="radio" name="q6" value="d"> &lt;header&gt;</label>
+                    </div>
+                </div>
+
+                <div class="question">
+                    <h3>Question 7 : Comment insère-t-on un commentaire en JavaScript ?</h3>
+                    <div class="options">
+                        <label><input type="radio" name="q7" value="a"> &lt;!-- commentaire --&gt;</label>
+                        <label><input type="radio" name="q7" value="b"> // commentaire</label>
+                        <label><input type="radio" name="q7" value="c"> # commentaire</label>
+                        <label><input type="radio" name="q7" value="d"> /* commentaire */</label>
+                    </div>
+                </div>
+
+                <div class="question">
+                    <h3>Question 8 : Quelle propriété CSS permet de centrer un texte ?</h3>
+                    <div class="options">
+                        <label><input type="radio" name="q8" value="a"> text-align: center</label>
+                        <label><input type="radio" name="q8" value="b"> align: center</label>
+                        <label><input type="radio" name="q8" value="c"> center-text: true</label>
+                        <label><input type="radio" name="q8" value="d"> text-position: center</label>
+                    </div>
+                </div>
+
+                <div class="question">
+                    <h3>Question 9 : Quelle balise est utilisée pour créer un formulaire HTML ?</h3>
+                    <div class="options">
+                        <label><input type="radio" name="q9" value="a"> &lt;form&gt;</label>
+                        <label><input type="radio" name="q9" value="b"> &lt;input&gt;</label>
+                        <label><input type="radio" name="q9" value="c"> &lt;formulaire&gt;</label>
+                        <label><input type="radio" name="q9" value="d"> &lt;submit&gt;</label>
+                    </div>
+                </div>
+
+                <div class="question">
+                    <h3>Question 10 : Comment affiche-t-on un message dans la console JavaScript ?</h3>
+                    <div class="options">
+                        <label><input type="radio" name="q10" value="a"> print("message")</label>
+                        <label><input type="radio" name="q10" value="b"> console.log("message")</label>
+                        <label><input type="radio" name="q10" value="c"> echo("message")</label>
+                        <label><input type="radio" name="q10" value="d"> display("message")</label>
+                    </div>
+                </div>
+
+                <div class="question">
+                    <h3>Question 11 : Quelle est la syntaxe correcte pour sélectionner un élément par son ID en CSS ?
+                    </h3>
+                    <div class="options">
+                        <label><input type="radio" name="q11" value="a"> .monId</label>
+                        <label><input type="radio" name="q11" value="b"> #monId</label>
+                        <label><input type="radio" name="q11" value="c"> *monId</label>
+                        <label><input type="radio" name="q11" value="d"> monId</label>
+                    </div>
+                </div>
+
+                <div class="question">
+                    <h3>Question 12 : Quel événement JavaScript est déclenché quand on clique sur un élément ?</h3>
+                    <div class="options">
+                        <label><input type="radio" name="q12" value="a"> onmouseover</label>
+                        <label><input type="radio" name="q12" value="b"> onclick</label>
+                        <label><input type="radio" name="q12" value="c"> onchange</label>
+                        <label><input type="radio" name="q12" value="d"> onpress</label>
+                    </div>
+                </div>
+
+                <button type="button" id="submitQuiz">Valider le Quiz</button>
+            </form>
+
+            <div id="quizResult"></div>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2025 - Site Personnel - Rayda Ktata</p>
+    </footer>
+
+    <script src="quiz.js"></script>
+</body>
+
+</html>
